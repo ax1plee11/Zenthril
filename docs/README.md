@@ -9,6 +9,9 @@ documentation is versioned, reviewed, and updated together with code changes.
 
 ## Core Documents
 
+- [`security/fortress-autonomous-defense.md`](security/fortress-autonomous-defense.md) - Fortress Autonomous Defense, Phase 0: factual architecture, proposed MADS/FTDP, trust boundaries and phased implementation.
+- [`security/fortress-autonomous-defense-acceptance.md`](security/fortress-autonomous-defense-acceptance.md) - documentation checks and future acceptance gates; no production readiness claim.
+
 - [`../README.md`](../README.md) - project overview, alpha status, features, and quick start.
 - [`../SECURITY.md`](../SECURITY.md) - security status, disclosure process, and known limitations.
 - [`../THREAT_MODEL.md`](../THREAT_MODEL.md) - trust boundaries, attacker model, and residual risk.

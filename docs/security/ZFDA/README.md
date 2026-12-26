@@ -1,5 +1,10 @@
 # ZFDA — Zenthril Fortress Defense Architecture
 
+Актуальное расширение: [Fortress Autonomous Defense — Phase 0](../fortress-autonomous-defense.md)
+и [матрица приёмки](../fortress-autonomous-defense-acceptance.md). MADS, Sentinel,
+FTDP, независимый Evidence Vault и эвакуация описаны как проект. Статусы старых
+отчётов ниже не подтверждают реализацию этих новых механизмов или production readiness.
+
 ZFDA — фундаментальный архитектурный принцип защиты приложения Zenthril. Вся архитектура строится по принципу многоуровневой, взаимосвязанной и отказоустойчивой защиты (Defense in Depth, Zero Trust, Least Privilege, Separation of Duties, Compartmentalization, Fail Secure, Assume Breach, Secure by Default, Defense Against Lateral Movement, Recovery by Design).
 
 ## Десять рубежей защиты

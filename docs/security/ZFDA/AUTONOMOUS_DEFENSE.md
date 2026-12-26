@@ -1,5 +1,11 @@
 # ZFDA 1.3 — Этап H: Autonomous Defense Production Readiness (Готовность автономной защиты к production)
 
+> Исторический отчёт об ограниченных прикладных мерах защиты. Название Production
+> Readiness не подтверждает готовность распределённой защиты. Расширенная MADS/FTDP,
+> Sentinel, независимый Evidence Vault и эвакуация имеют статус проекта в
+> [Fortress Autonomous Defense — Phase 0](../fortress-autonomous-defense.md).
+> Слово Verified в этом отчёте не заменяет свежий протокол испытаний и внешний аудит.
+
 ## 1. Обзор текущей реализации
 
 Autonomous Defense в Zenthril реализована через следующие компоненты:
